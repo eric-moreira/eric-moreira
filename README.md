@@ -7,7 +7,8 @@
 <body>
   <h1>Eric - Linux Engineer / Systems Programming / Backend Developer</h1>
   <h2>Contact: </h2>
-  <ul><li>email: e_moreira@disroot.org</li></ul>
+  <ul><li>email: e_moreira@disroot.org</li>
+  <li>medium: https://medium.com/@e_moreira</li></ul>
   <h2>Skills</h2>
   <ul>
     <li>Software Engineer / Infrastructure Specialist </li>
